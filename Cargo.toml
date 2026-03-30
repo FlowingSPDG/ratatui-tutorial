@@ -1,0 +1,12 @@
+[package]
+name = "ratatui-tutorial"
+version = "0.1.0"
+edition = "2021"
+description = "Zenn 向け Ratatui チュートリアル用サンプル"
+rust-version = "1.86"
+
+[dependencies]
+color-eyre = "0.6"
+crossterm = "0.29"
+ratatui = "0.30.0"
+mousefood = "0.5"

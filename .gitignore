@@ -1,0 +1,6 @@
+# Zenn 記事ドラフト（リポジトリには含めない）
+/draft/
+
+/target/
+**/*.rs.bk
+.DS_Store
